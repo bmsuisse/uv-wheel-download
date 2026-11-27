@@ -36,5 +36,8 @@ packages = ["uv_wheel_download"]
 [tool.pytest.ini_options]
 pythonpath = ["."]
 
+[tool.uv]
+exclude-newer = "5 days"
+
 [tool.ruff]
 line-length = 120
